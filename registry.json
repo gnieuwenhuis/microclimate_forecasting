@@ -1,25 +1,25 @@
 {
   "entries": {
     "lethbridge/temp": {
-      "version": "lethbridge-temp-20261101T0456Z",
-      "release_asset_url": "https://github.com/gnieuwenhuis/microclimate_forecasting/releases/download/champion-lethbridge-temp-20261101T0456Z/lethbridge-temp-20261101T0456Z.joblib",
-      "promoted_at": "2026-11-01T04:56:24.447639Z",
+      "version": "lethbridge-temp-20261201T1454Z",
+      "release_asset_url": "https://github.com/gnieuwenhuis/microclimate_forecasting/releases/download/champion-lethbridge-temp-20261201T1454Z/lethbridge-temp-20261201T1454Z.joblib",
+      "promoted_at": "2026-12-01T14:54:27.040759Z",
       "holdout_metrics": {
-        "mae": 1.2918953109668407,
-        "baseline_mae": 1.6480090267161682,
-        "champion_mae": 1.6480090267161682,
-        "mae_skill": 0.21608723615969605
+        "mae": 1.2763742292390987,
+        "baseline_mae": 1.6651143136083466,
+        "champion_mae": 1.6651143136083466,
+        "mae_skill": 0.23346149942512828
       }
     },
     "lethbridge/pop": {
-      "version": "lethbridge-pop-20261101T0456Z",
-      "release_asset_url": "https://github.com/gnieuwenhuis/microclimate_forecasting/releases/download/champion-lethbridge-pop-20261101T0456Z/lethbridge-pop-20261101T0456Z.joblib",
-      "promoted_at": "2026-11-01T04:56:24.447639Z",
+      "version": "lethbridge-pop-20261201T1454Z",
+      "release_asset_url": "https://github.com/gnieuwenhuis/microclimate_forecasting/releases/download/champion-lethbridge-pop-20261201T1454Z/lethbridge-pop-20261201T1454Z.joblib",
+      "promoted_at": "2026-12-01T14:54:27.040759Z",
       "holdout_metrics": {
-        "brier": 0.02591922983185868,
-        "baseline_brier": 0.04025624226541458,
-        "champion_brier": 0.04025624226541458,
-        "bss": 0.3561438332726172
+        "brier": 0.026443115547646192,
+        "baseline_brier": 0.038250251358794646,
+        "champion_brier": 0.038250251358794646,
+        "bss": 0.30868126069016566
       }
     }
   }
